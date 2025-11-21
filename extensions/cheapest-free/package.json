@@ -1,0 +1,10 @@
+{
+  "name": "cheapest-free",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "shopify app function build"
+  },
+  "devDependencies": {
+    "@shopify/shopify-function": "latest"
+  }
+}

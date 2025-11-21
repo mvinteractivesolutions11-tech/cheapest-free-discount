@@ -1,0 +1,10 @@
+name = "cheapest-free"
+
+uid = "9809b7e8-1495-0af7-d914-5474b31089a87fb3c5f3"
+
+type = "product_discounts"
+api_version = "2024-10"
+
+[build]
+command = "npm run build"
+path = "dist"
